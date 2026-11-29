@@ -12,3 +12,11 @@
 - Bug diperbaiki saat uji: timer tampil NaN (HUD baca field salah); Batu tak terlihat di shot KO (translate ganda); lompat saat recovery serangan tertelan (sekarang di-buffer).
 - sha256: game/src/main.js 22d5a568…, fighter.js a5777eb6…, render.js 489d4f84…, main.ts 04e101a1…, vendor/makefun-game.ts dc671875… (sama dengan kit), dossier.json dd5e3f74….
 - Deadline: 30 Nov 2026 19:00 WIB; cutoff blind round 1 = 30 Nov 2026 01:00 WIB. Hadiah $100. Kuota: 10/hari + 20 total situs, tier skill terendah 3/hari; dipakai 0 untuk lomba ini.
+
+## Submission
+
+- Submission: 01a2273c-4b60-71bd-a61a-ab7b9674fc2a
+- Commit: ac43e38cf1a582de18cc20d3d4981c1b3a4a38f7
+- Repo: https://github.com/lukmannurh/best-two-player-fighting-game-20261129-1200
+- Claim code: AF-5TT9C-G0FSJ-NAP7T-PTHQS
+- Submitted: 2026-11-29T12:16:50.229Z (parent pipeline)
